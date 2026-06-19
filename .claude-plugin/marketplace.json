@@ -1,0 +1,13 @@
+{
+  "name": "wsb-tools",
+  "owner": { "name": "Westside Build" },
+  "plugins": [
+    {
+      "name": "wsb-datum",
+      "source": ".",
+      "description": "Westside Build's firm-aware assistant, grounded in Procore, Outlook, and SharePoint.",
+      "version": "0.1.0",
+      "author": { "name": "Westside Build" }
+    }
+  ]
+}
